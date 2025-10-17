@@ -4,9 +4,105 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Admin Dashboard</title>
-  <link rel="stylesheet" href="style.css">
+  <link href="style.css" rel="stylesheet">
+  <link href="https://cdn.materialdesignicons.com/7.0.96/css/materialdesignicons.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
 </head>
 <body>
-  
+
+  <div id="grid-container">
+
+    <div id="sidebar">
+
+      <div id="upper-sidebar">
+        <i class="mdi mdi-view-dashboard"></i>
+        <p>Dashboard</p>
+      </div>
+
+      <div id="middle-sidebar">
+        <div class="sidebar-row">
+          <i class="mdi mdi-home" class="sidebar-icon"></i>
+          <p>Home</p>
+        </div>
+        <div class="sidebar-row">
+          <i class="mdi mdi-card-account-details-outline" class="sidebar-icon"></i>
+          <p>Profile</p>
+        </div>
+        <div class="sidebar-row">
+          <i class="mdi mdi-message-reply" class="sidebar-icon"></i>
+          <p>Messages</p>
+        </div>
+        <div class="sidebar-row">
+          <i class="mdi mdi-clock-time-three" class="sidebar-icon"></i>
+          <p>History</p>
+        </div>
+        <div class="sidebar-row">
+          <i class="mdi mdi-file-multiple" class="sidebar-icon"></i>
+          <p>Tasks</p>
+        </div>
+        <div class="sidebar-row">
+          <i class="mdi mdi-account-group" class="sidebar-icon"></i>
+          <p>Communities</p>
+        </div>
+        <div class="sidebar-row">
+          <i class="mdi mdi-file-multiple" class="sidebar-icon"></i>
+          <p>Tasks</p>
+        </div>
+      </div>
+
+      <div id="bottom-sidebar">
+        <div class="sidebar-row">
+          <i class="mdi mdi-cog" class="sidebar-icon"></i>
+          <p>Settings</p>
+        </div>
+        <div class="sidebar-row">
+          <i class="mdi mdi-help-box" class="sidebar-icon"></i>
+          <p>Support</p>
+        </div>
+        <div class="sidebar-row">
+          <i class="mdi mdi-shield-check" class="sidebar-icon"></i>
+          <p>Privacy</p>
+        </div>
+      </div>
+
+    </div>
+
+    <div id="main-content">
+
+      <div id="upper-content">
+        <div id="upper-content-top-bar">
+          <div id="upper-content-top-bar-left">
+            <i class="mdi mdi-magnify" class="content-icon"></i>
+            <input id="search-bar" type="search">
+          </div>
+          <div id="upper-content-top-bar-right">
+            <i class="mdi mdi-bell-ring-outline" class="content-icon"></i>
+            <img class="profile-icon" src="resources/cute-icon.webp" ></i>
+            <p>Morgan Oakley</p>
+          </div>
+        </div>
+        <div id="upper-content-bottom-bar">
+          <div id="upper-content-bottom-bar-left">
+            <img src="resources/cute-icon.webp" ></i>
+            <div id="welcome-text">
+              <p id="hi-there-text">Hi there,</p>
+              <p id="user-name-text">Morgan Oakley (@morgan)</p>
+            </div>
+          </div>
+          <div id="upper-content-bottom-bar-right">
+            <button>New</button>
+            <button>Upload</button>
+            <button>Share</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="lower-content">
+      </div>
+
+    </div>
+
+  </div>
+
 </body>
 </html>
