@@ -84,11 +84,7 @@ body {
 
 #main-content {
   display: grid;
-  grid-template: 1fr 3fr / 1fr;
-}
-
-.content-icon {
-
+  grid-template: 1fr 4fr / 1fr;
 }
 
 .profile-icon {
@@ -209,6 +205,79 @@ body {
 
 #lower-content {
   background-color: aliceblue;
+  display: grid;
+  grid-template-columns: 3fr 1fr;
 }
+
+.content-part-name {
+  font-weight: 700;
+  font-size: 1rem;
+  padding: 0;
+  margin: 3% 0 1% 2%;
+}
+
+/* Lower content left side START */
+
+#lower-content-left-side {
+  background-color:aliceblue;
+}
+
+#projects-grid {
+  display: grid;
+  grid-template: 1fr 1fr 1fr / 1fr 1fr;
+  row-gap: 4%;
+}
+
+.project {
+  background-color: white;
+  margin-left: 4%;
+  width: 80%;
+  border-left: 6px solid orange;
+  border-radius: 6px;
+
+  position: relative;
+  padding-bottom: 2.5rem;
+}
+
+.project p {
+  width: 70%;
+  margin-left: 8%;
+  margin-bottom: 2%;
+}
+
+.project-name {
+  margin: 4% 0 2% 0;
+  font-weight: 700;
+  font-size: 1rem;
+}
+
+.project-description {
+  margin: 0 0 0 0;
+  font-size: 0.8rem;
+}
+
+#project-button-div {
+  position: absolute;
+  bottom: 10%;
+  right: 15%;
+  display: flex;
+  gap: 30%;
+}
+
+#project-button-div i {
+  font-size: 1.5rem;
+}
+
+/* Lower content left side END */
+
+/* Lower content right side START */
+
+#lower-content-right-side {
+  background-color: teal;
+}
+
+/* Lower content right side END */
+
+/* Lower content END*/
 
 /*** Main content END ***/
