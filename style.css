@@ -19,9 +19,9 @@ body {
   font-weight: 500;
   color: white;
 
-  display: grid;
-  grid-template: 1fr 4fr 2fr 3fr / 1fr;
-  gap: 10%
+  display: flex;
+  flex-direction: column;
+  gap: 10%;
 }
 
 #upper-sidebar{
@@ -43,13 +43,13 @@ body {
 #upper-sidebar i {
   margin: 0;
   padding: 0;
-  font-size: 2rem;
+  font-size: 2.5rem;
 }
 
 #middle-sidebar {
   display: grid;
-  grid-template: repeat(6, 1fr) / 1fr;
-  gap: 5%;
+  grid-template-rows: repeat(6, 1fr);
+  gap: 10%;
 }
 
 .sidebar-row {
@@ -73,8 +73,9 @@ body {
 }
 
 #bottom-sidebar {
+  margin-top: 20%;
   display: grid;
-  grid-template: repeat(3, 1fr) / 1fr;
+  grid-template-rows: repeat(3, 50%);
   gap: 5%;
 }
 
@@ -270,9 +271,6 @@ body {
 /* Lower content left side END */
 
 /* Lower content right side START */
-
-#lower-content-right-side {
-}
 
 #announcement-header {
   margin-top: 9%;
